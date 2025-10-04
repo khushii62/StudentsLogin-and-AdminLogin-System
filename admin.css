@@ -1,0 +1,141 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: #eef2f7;
+    margin: 0;
+    padding: 0;
+}
+
+.container {
+    width: 95%;
+    margin: 25px auto;
+    max-width: 1300px;
+}
+
+.card {
+    background: #fff;
+    padding: 20px 25px;
+    margin: 20px 0;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    transition: all 0.3s ease-in-out;
+}
+
+.card:hover {
+    box-shadow: 0 6px 18px rgba(0,0,0,0.15);
+}
+
+h2, h3 {
+    margin: 0 0 15px;
+    color: #2c3e50;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+    font-size: 14px;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+th, td {
+    border: 1px solid #e1e4eb;
+    padding: 12px;
+    text-align: center;
+}
+
+th {
+    background: linear-gradient(90deg, #007bff, #0056b3);
+    color: #fff;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+td {
+    background: #fafbfc;
+    color: #333;
+}
+
+tr:nth-child(even) td {
+    background: #f5f7fa;
+}
+
+.btn {
+    padding: 8px 14px;
+    border: none;
+    border-radius: 6px;
+    color: #fff;
+    font-size: 14px;
+    font-weight: 500;
+    cursor: pointer;
+    margin: 2px;
+    transition: background 0.3s ease, transform 0.2s ease;
+}
+
+.btn:hover {
+    transform: translateY(-2px);
+    opacity: 0.95;
+}
+
+.btn-success {
+    background: linear-gradient(90deg, #28a745, #218838);
+}
+
+.btn-danger {
+    background: linear-gradient(90deg, #dc3545, #b52a37);
+}
+
+.btn-primary {
+    background: linear-gradient(90deg, #007bff, #0056b3);
+}
+
+.btn-primary:hover {
+    background: linear-gradient(90deg, #0069d9, #004085);
+}
+
+#addForm, #resultForm {
+    display: none;
+    margin-top: 15px;
+}
+
+input[type=text], 
+input[type=email], 
+input[type=password], 
+input[type=date], 
+input[type=number], 
+textarea {
+    width: 95%;
+    padding: 10px;
+    margin: 6px 0;
+    border: 1px solid #dcdfe6;
+    border-radius: 6px;
+    font-size: 14px;
+    background: #fff;
+    transition: border 0.3s;
+}
+
+input:focus, textarea:focus {
+    border-color: #007bff;
+    outline: none;
+    box-shadow: 0 0 4px rgba(0,123,255,0.25);
+}
+
+textarea {
+    resize: none;
+}
+
+ul {
+    list-style: none;
+    padding: 0;
+}
+
+ul li {
+    padding: 10px;
+    background: #f8f9fa;
+    border: 1px solid #e1e4eb;
+    border-radius: 6px;
+    margin-bottom: 8px;
+    font-size: 14px;
+    color: #2c3e50;
+}
